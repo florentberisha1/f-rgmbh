@@ -1,0 +1,27 @@
+{
+  "name": "f-r-gartenbau-website",
+  "version": "1.0.0",
+  "description": "F-R Gartenbau - Professioneller Garten- und Landschaftsbau Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'Static build complete - ready for deployment'"
+  },
+  "keywords": [
+    "gartenbau",
+    "landschaftsbau",
+    "website",
+    "static",
+    "vercel"
+  ],
+  "author": "F-R Gartenbau",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12",
+    "express": "^4.19.2"
+  }
+}
